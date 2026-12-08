@@ -41,5 +41,39 @@ end
 copy running-config startup-config
 ```
 
+## Lab screenshots
+
+### Network topology
+
+![Network topology](./topology.png)
+
+### VLAN membership
+
+![VLAN membership](./vlan-brief.png)
+
+### Fa0/1 access port
+
+![Fa0/1 access port](./fa0-1-switchport.png)
+
+### Fa0/2 access port
+
+![Fa0/2 access port](./fa0-2-switchport.png)
+
+### Successful same-VLAN ping
+
+![Successful same-VLAN ping](./same-vlan-ping.png)
+
+### Cross-VLAN ping without routing
+
+![Cross-VLAN ping without routing](./cross-vlan-ping.png)
+
+### Packet simulation
+
+![Packet simulation](./simulation.png)
+
+### MAC address table
+
+![MAC address table](./mac-address-table.png)
+
 ## Assets
-Original Packet Tracer file and eight screenshots supplied by the learner; binary upload pending. Results above are based on screenshots, not independent execution of the Packet Tracer file.
+All eight screenshots are stored alongside this README. The original Packet Tracer file is not yet present in this project directory. Results are based on screenshots, not independent execution of the Packet Tracer file.
