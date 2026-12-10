@@ -1,6 +1,6 @@
 # Lab 03 — Inter-VLAN Routing (Router-on-a-Stick)
 
-**Status:** Lab plan and theory documented; practical evidence pending.
+**Status:** Core configuration verified from screenshots; binary assets and remaining tests pending.
 
 ## Objective
 Enable communication between HR, FINANCE and IT across two Cisco 2960 switches using a Cisco 2911 router and IEEE 802.1Q subinterfaces.
@@ -58,4 +58,16 @@ PC0 (192.168.10.11) sends traffic for PC7 (192.168.20.13) to its default gateway
 Shut down Gi0/0.20, test HR-to-Finance failure and same-VLAN Finance connectivity, then restore with `no shutdown` and retest. HR-to-IT should remain operational.
 
 ## Evidence
-Packet Tracer file, screenshots and actual test results are pending. No successful execution is claimed.
+Eight screenshots and the Packet Tracer file were supplied for review. SW1 Gi0/1 and Gi0/2 are trunking with native VLAN 1 and VLANs 10,20,30 allowed, active and forwarding. R1 Gi0/0 and all three subinterfaces are up/up. The routing table contains all three connected /24 networks and local /32 gateway routes. ARP entries are present on all three subinterfaces. Pings to 192.168.20.13 and 192.168.30.13 each returned 4/4 replies, 0% loss, TTL 127; source PC is not visible.
+
+### Screenshot manifest (binary upload pending)
+- `screenshots/01-network-topology.png`
+- `screenshots/02-sw1-trunk-verification.png`
+- `screenshots/03-router-subinterface-configuration.png`
+- `screenshots/04-router-interface-status.png`
+- `screenshots/05-router-routing-table.png`
+- `screenshots/06-router-arp-table.png`
+- `screenshots/07-finance-successful-ping.png`
+- `screenshots/08-it-successful-ping.png`
+
+Packet Tracer file: `03-Inter-VLAN-Routing.pkt` (upload pending; not executed during review). Traceroute, inbound/outbound PDU inspection and troubleshooting/recovery evidence remain pending.
