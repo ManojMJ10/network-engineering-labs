@@ -6,7 +6,7 @@ A progressive Cisco Packet Tracer project covering departmental network segmenta
 |---|---|---|
 | [01 — VLAN Fundamentals](01-VLAN-Fundamentals/README.md) | Access VLANs and MAC learning | Core lab verified; assets pending |
 | [02 — VLAN Trunking](02-VLAN-Trunking/README.md) | IEEE 802.1Q trunking | Documentation added; assets and remaining tests pending |
-| 03 | Inter-VLAN routing | Upcoming |
+| [03 — Inter-VLAN Routing](03-Inter-VLAN-Routing/README.md) | Router-on-a-Stick | Theory documented; practical evidence pending |
 | 04 | Layer 3 switching | Upcoming |
 | 05 | Advanced VLAN concepts | Upcoming |
 | 06 | VLAN security | Upcoming |
